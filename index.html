@@ -281,7 +281,20 @@ footer{background:#12201a;color:#e8e0d1;padding:clamp(44px,6vw,72px) 0 0;margin-
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .hero-frame img{object-fit:contain;padding:4%}.pres-img{background:#f3ecde}.pres-img img{object-fit:contain;padding:3%}@media(max-width:860px){.pres-img{aspect-ratio:4/3}.hero-frame{aspect-ratio:1/1}}
-</style>
+.contact{padding:clamp(30px,5vw,60px) 0 clamp(40px,6vw,70px)}
+.ct-in{background:linear-gradient(135deg,#1d3327,#12201a);color:#f3ebdc;border-radius:calc(var(--r) + 10px);padding:clamp(28px,4vw,52px);display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+.ct-in h2{font-size:clamp(24px,3.2vw,36px);font-weight:800;margin:10px 0 10px;color:#fbf6ec}
+.ct-in p{color:rgba(243,235,220,.75);font-size:15px;line-height:1.9;max-width:46ch}
+.ct-in .eyebrow{color:var(--tan)}.ct-in .eyebrow::before{background:var(--tan)}
+.ct-card{background:rgba(255,253,248,.07);border:1px solid rgba(243,235,220,.16);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.ct-card b{font-size:18px}.ct-card small{color:var(--tan);letter-spacing:.08em}
+.ct-num{font-size:24px;font-weight:800;direction:ltr;text-align:right;letter-spacing:.04em;color:#fff}
+.ct-card .btn{width:100%}.btn.wa-b{background:#25a35f;color:#fff}.btn.wa-b:hover{background:#1f8f52;transform:translateY(-2px)}
+.btn.outl{border:1px solid rgba(243,235,220,.3);color:#f3ebdc}.btn.outl:hover{background:rgba(243,235,220,.1)}
+.fab{position:fixed;inset-block-end:20px;inset-inline-end:20px;z-index:80;width:58px;height:58px;border-radius:50%;background:#25a35f;color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.5);transition:.25s}
+.fab:hover{transform:scale(1.07);background:#1f8f52}.fab svg{width:30px;height:30px;fill:#fff}
+@media(max-width:860px){.ct-in{grid-template-columns:1fr}}
+.btn svg{width:20px;height:20px;fill:currentColor;flex:none}@media(max-width:560px){.credit{padding-bottom:96px}}</style>
 </head>
 <body id="top">
 <div class="topbar">
@@ -407,6 +420,11 @@ footer{background:#12201a;color:#e8e0d1;padding:clamp(44px,6vw,72px) 0 0;margin-
     </div>
   </div>
 </section>
+<section class="contact" id="contact"><div class="wrap"><div class="ct-in">
+<div><span class="eyebrow">تواصل معنا</span><h2>اطلب أو اسأل مباشرة من محمصة قها</h2><p>فريق محمصة قها جاهز يساعدك في اختيار المحصول المناسب لمزاجك وطريقة تحضيرك. كلمنا على واتساب في أي وقت.</p></div>
+<div class="ct-card"><div><small>واتساب محمصة قها</small></div><div class="ct-num">+966 50 030 7945</div>
+<a class="btn wa-b" href="https://wa.me/966500307945" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.5 15.2L2 22l4.9-1.4A10 10 0 1012 2zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.6-.1a11 11 0 01-5.5-4.7c-.5-.8-.9-1.8-.6-2.6.2-.6.8-1.1 1.2-1.2.2-.1.5-.1.7.1l.9 1.5c.1.2.1.4 0 .6l-.5.6c-.1.2-.2.4 0 .7.5.9 1.4 1.8 2.4 2.3.3.2.5.1.7-.1l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.4.2.6z"/></svg> تواصل على واتساب</a>
+<a class="btn outl" href="https://www.tiktok.com/@qaha.roaster" target="_blank" rel="noopener">تيك توك @qaha.roaster</a></div></div></div></section>
 <footer>
   <div class="wrap">
     <div class="f-grid">
@@ -439,7 +457,7 @@ footer{background:#12201a;color:#e8e0d1;padding:clamp(44px,6vw,72px) 0 0;margin-
         <h4>تواصل</h4>
         <a href="https://www.tiktok.com/@qaha.roaster" target="_blank" rel="noopener">تيك توك: @qaha.roaster</a>
         <a href="https://qaha.sa" target="_blank" rel="noopener">الموقع الرسمي: qaha.sa</a>
-        <span>الرقم الضريبي 300987972200003</span>
+        <a href="https://wa.me/966500307945" target="_blank" rel="noopener" style="direction:ltr;text-align:right">WhatsApp: +966 50 030 7945</a><span>الرقم الضريبي 300987972200003</span>
       </div>
     </div>
     <div class="credit">
@@ -452,6 +470,7 @@ footer{background:#12201a;color:#e8e0d1;padding:clamp(44px,6vw,72px) 0 0;margin-
   </div>
 </footer>
 
+<a class="fab" href="https://wa.me/966500307945" target="_blank" rel="noopener" aria-label="تواصل واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.5 15.2L2 22l4.9-1.4A10 10 0 1012 2zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.6-.1a11 11 0 01-5.5-4.7c-.5-.8-.9-1.8-.6-2.6.2-.6.8-1.1 1.2-1.2.2-.1.5-.1.7.1l.9 1.5c.1.2.1.4 0 .6l-.5.6c-.1.2-.2.4 0 .7.5.9 1.4 1.8 2.4 2.3.3.2.5.1.7-.1l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.4.2.6z"/></svg></a>
 <div class="overlay" id="overlay"></div>
 <aside class="drawer" id="drawer" aria-label="سلة الطلبات">
   <div class="drawer-hd">
@@ -463,7 +482,7 @@ footer{background:#12201a;color:#e8e0d1;padding:clamp(44px,6vw,72px) 0 0;margin-
   <div class="drawer-body" id="cartBody"></div>
   <div class="drawer-ft">
     <div class="row"><span>الإجمالي</span><b id="total">0 ر.س</b></div>
-    <p class="hint">الطلب بيتبعت على واتساب بالمحاصيل والكميات والإجمالي، ومحتاج تأكيد قبل الشحن.</p>
+    <p class="hint">طلب تجريبي: بيتبعت لمطوّر الموقع على واتساب عشان يشوف طريقة الطلب، مش للمحمصة.</p>
     <div class="field"><label for="cName">الاسم</label><input id="cName" placeholder="اسمك"></div>
     <div class="field"><label for="cCity">المدينة</label><input id="cCity" placeholder="مدينتك"></div>
     <button class="wa" id="checkout" disabled>
